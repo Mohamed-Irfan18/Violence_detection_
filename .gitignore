@@ -1,0 +1,14 @@
+# Datasets & generated files
+dataset/
+frames/
+uploaded_video.mp4
+violence_results.xlsx
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model weights (if large)
+model/*.h5
+model/*.pt
+model/*.pth

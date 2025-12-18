@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Violence Detection System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>🚨 Violence Detection System</h1>
+    <p class="subtitle">Upload a video to detect violent activity</p>
+
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="video" required>
+        <button type="submit">Analyze Video</button>
+    </form>
+
+    {% if result %}
+    <div class="result-box">
+        {{ result | safe }}
+        <br>
+        <a href="/download" class="download-btn">⬇ Download Excel Report</a>
+    </div>
+    {% endif %}
+</div>
+
+</body>
+</html>
